@@ -1,0 +1,300 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'input.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42isom
+  Duration: 00:03:23.20, start: 0.000000, bitrate: 1227 kb/s
+  Stream #0:0[0x1](und): Video: h264 (Baseline) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 464x832, 1160 kb/s, 59.94 fps, 59.94 tbr, 600 tbn (default)
+    Metadata:
+      vendor_id       : [0][0][0][0]
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 63 kb/s (default)
+    Metadata:
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x118318000] deprecated pixel format used, make sure you did set range correctly
+Output #0, image2, to 'frames/scene-%03d.jpg':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42isom
+    encoder         : Lavf62.3.100
+  Stream #0:0(und): Video: mjpeg, yuvj420p(pc, bt709, progressive), 640x1148, q=2-31, 200 kb/s, 1 fps, 1 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mjpeg
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=   67 fps=0.0 q=2.0 size=N/A time=00:01:07.00 bitrate=N/A speed= 133x elapsed=0:00:00.50    frame=  134 fps=133 q=2.0 size=N/A time=00:02:14.00 bitrate=N/A speed= 133x elapsed=0:00:01.01    frame=  202 fps=133 q=2.0 size=N/A time=00:03:22.00 bitrate=N/A speed= 133x elapsed=0:00:01.51    [out#0/image2 @ 0x60000339c000] video:8003KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=  203 fps=134 q=2.0 Lsize=N/A time=00:03:23.00 bitrate=N/A speed= 134x elapsed=0:00:01.51    
+════════════════════════════════════════════════════════════
+🏡 PROPERTY ANALYSIS SYSTEM
+════════════════════════════════════════════════════════════
+Starting property video analysis...
+Input video: input.mp4
+Frames directory: frames
+✓ Frames already extracted, skipping extraction...
+⏱️ Parsing timestamps...
+   Found 0 timestamp entries
+🤖 Starting AI classification of frames...
+🏷️ Classifying frames using AI...
+   Total frames to classify: 203
+   Progress: 10/203 frames classified...
+   Progress: 20/203 frames classified...
+   Progress: 30/203 frames classified...
+   Progress: 40/203 frames classified...
+   Progress: 50/203 frames classified...
+   Progress: 60/203 frames classified...
+   Progress: 70/203 frames classified...
+   Progress: 80/203 frames classified...
+   Progress: 90/203 frames classified...
+   Progress: 100/203 frames classified...
+   Progress: 110/203 frames classified...
+   Progress: 120/203 frames classified...
+   Progress: 130/203 frames classified...
+   Progress: 140/203 frames classified...
+   Progress: 150/203 frames classified...
+   Progress: 160/203 frames classified...
+   Progress: 170/203 frames classified...
+   Progress: 180/203 frames classified...
+   Progress: 190/203 frames classified...
+   Progress: 200/203 frames classified...
+   ✅ Classification complete: 203 frames processed
+   Classified 203 frames
+🔧 Building timeline from results...
+   Created 203 timeline entries
+🔗 Grouping consecutive frames by room type...
+   Found 85 groups (15 valid)
+🏠 Processing room sequences...
+   Processed into 15 final room groups
+📋 Processed Frames Summary:
+   Total room groups: 15
+   Total frames: 107
+============================================================
+🏡 STARTING ROOM ANALYSIS PIPELINE
+============================================================
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📦 STEP 1: GROUPING FRAMES BY ROOM ID
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 Grouping Results:
+   • Input room groups: 15
+   • Unique room IDs: 13
+   • Total frames: 107
+📋 Room Details:
+   living room1 │  4 frames │ ████
+   living room2 │  8 frames │ ████████
+   other10      │  5 frames │ █████
+   bathroom3    │  7 frames │ ███████
+   living room3 │  5 frames │ █████
+   kitchen_main │ 32 frames │ ████████████████████
+   bathroom5    │ 10 frames │ ██████████
+   bedroom8     │  4 frames │ ████
+   bedroom9     │  5 frames │ █████
+   other19      │  5 frames │ █████
+   other21      │  5 frames │ █████
+   other25      │ 13 frames │ █████████████
+   exterior3    │  4 frames │ ████
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔍 STEP 2: FILTERING ROOMS BY TYPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 Target Room Types:
+   • bedroom
+   • bathroom
+   • kitchen
+   • living room
+   • balcony
+   • exterior
+   • dining room
+   • study room
+📊 Filter Results:
+   ✅ Included: 9 rooms
+   ❌ Excluded: 4 rooms
+   📁 Total: 13 rooms
+🚫 Excluded Rooms:
+   • other10 (5 frames)
+   • other19 (5 frames)
+   • other21 (5 frames)
+   • other25 (13 frames)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔬 STEP 3: COMPREHENSIVE ROOM ANALYSIS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Analyzing area and selecting best images for each room...
+[1/9] Processing: living room1
+   • Type: living room
+   • Frames: 4
+   • Status: Sending to AI...
+      • Preparing 4 images for analysis...
+   ✅ Analysis Complete:
+      - Area: 250 sq ft
+      - Confidence: medium
+      - Best images selected: 3
+      - Top image: scene-013.jpg
+      - Excluded: 1 images
+[2/9] Processing: living room2
+   • Type: living room
+   • Frames: 8
+   • Status: Sending to AI...
+      • Preparing 8 images for analysis...
+   ✅ Analysis Complete:
+      - Area: 200 sq ft
+      - Confidence: medium
+      - Best images selected: 3
+      - Top image: scene-028.jpg
+      - Excluded: 5 images
+[3/9] Processing: bathroom3
+   • Type: bathroom
+   • Frames: 7
+   • Status: Sending to AI...
+      • Preparing 7 images for analysis...
+   ✅ Analysis Complete:
+      - Area: 40 sq ft
+      - Confidence: medium
+      - Best images selected: 3
+      - Top image: scene-065.jpg
+      - Excluded: 4 images
+[4/9] Processing: living room3
+   • Type: living room
+   • Frames: 5
+   • Status: Sending to AI...
+      • Preparing 5 images for analysis...
+   ✅ Analysis Complete:
+      - Area: 250 sq ft
+      - Confidence: medium
+      - Best images selected: 3
+      - Top image: scene-077.jpg
+      - Excluded: 2 images
+[5/9] Processing: kitchen_main
+   • Type: kitchen
+   • Frames: 32
+   • Status: Sending to AI...
+      • Preparing 32 images for analysis...
+   ✅ Analysis Complete:
+      - Area: 150 sq ft
+      - Confidence: medium
+      - Best images selected: 3
+      - Top image: scene-086.jpg
+      - Excluded: 29 images
+[6/9] Processing: bathroom5
+   • Type: bathroom
+   • Frames: 10
+   • Status: Sending to AI...
+      • Preparing 10 images for analysis...
+   ✅ Analysis Complete:
+      - Area: 40 sq ft
+      - Confidence: medium
+      - Best images selected: 3
+      - Top image: scene-105.jpg
+      - Excluded: 7 images
+[7/9] Processing: bedroom8
+   • Type: bedroom
+   • Frames: 4
+   • Status: Sending to AI...
+      • Preparing 4 images for analysis...
+   ✅ Analysis Complete:
+      - Area: 120 sq ft
+      - Confidence: medium
+      - Best images selected: 3
+      - Top image: scene-119.jpg
+      - Excluded: 1 images
+[8/9] Processing: bedroom9
+   • Type: bedroom
+   • Frames: 5
+   • Status: Sending to AI...
+      • Preparing 5 images for analysis...
+   ✅ Analysis Complete:
+      - Area: 120 sq ft
+      - Confidence: medium
+      - Best images selected: 3
+      - Top image: scene-133.jpg
+      - Excluded: 2 images
+[9/9] Processing: exterior3
+   • Type: exterior
+   • Frames: 4
+   • Status: Sending to AI...
+      • Preparing 4 images for analysis...
+   ✅ Analysis Complete:
+      - Area: 0 sq ft
+      - Confidence: low
+      - Best images selected: 3
+      - Top image: scene-201.jpg
+      - Excluded: 1 images
+────────────────────────────────────────────────────────────
+📈 Analysis Complete:
+   • Rooms analyzed: 9/9
+   • Total area calculated: 1170 sq ft
+   • Average area per room: 130 sq ft
+────────────────────────────────────────────────────────────
+════════════════════════════════════════════════════════════
+📊 FINAL ROOM ANALYSIS SUMMARY
+════════════════════════════════════════════════════════════
+🏠 BATHROOMS (2):
+   ──────────────────────────────────────────────────
+   bathroom3       │   40 sq ft │ 🟡 medium
+                    └─ Best: scene-065.jpg
+   bathroom5       │   40 sq ft │ 🟡 medium
+                    └─ Best: scene-105.jpg
+   ──────────────────────────────────────────────────
+   Subtotal: 80 sq ft (Avg: 40 sq ft)
+🏠 BEDROOMS (2):
+   ──────────────────────────────────────────────────
+   bedroom8        │  120 sq ft │ 🟡 medium
+                    └─ Best: scene-119.jpg
+   bedroom9        │  120 sq ft │ 🟡 medium
+                    └─ Best: scene-133.jpg
+   ──────────────────────────────────────────────────
+   Subtotal: 240 sq ft (Avg: 120 sq ft)
+🏠 EXTERIORS (1):
+   ──────────────────────────────────────────────────
+   exterior3       │    0 sq ft │ 🔴 low
+                    └─ Best: scene-201.jpg
+   ──────────────────────────────────────────────────
+   Subtotal: 0 sq ft (Avg: 0 sq ft)
+🏠 KITCHENS (1):
+   ──────────────────────────────────────────────────
+   kitchen_main    │  150 sq ft │ 🟡 medium
+                    └─ Best: scene-086.jpg
+   ──────────────────────────────────────────────────
+   Subtotal: 150 sq ft (Avg: 150 sq ft)
+🏠 LIVING ROOMS (3):
+   ──────────────────────────────────────────────────
+   living room1    │  250 sq ft │ 🟡 medium
+                    └─ Best: scene-013.jpg
+   living room2    │  200 sq ft │ 🟡 medium
+                    └─ Best: scene-028.jpg
+   living room3    │  250 sq ft │ 🟡 medium
+                    └─ Best: scene-077.jpg
+   ──────────────────────────────────────────────────
+   Subtotal: 700 sq ft (Avg: 233 sq ft)
+════════════════════════════════════════════════════════════
+📈 PROPERTY TOTALS:
+   • Total Area: 1170 sq ft
+   • Rooms Analyzed: 9
+   • Average Room Size: 130 sq ft
+   • Confidence: 0 high, 8 medium, 1 low
+════════════════════════════════════════════════════════════
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📈 FINAL DATA PREPARATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Organizing all rooms for output...
+📊 Room Distribution:
+   • Total rooms in property: 13
+   • Filtered for analysis: 9
+   • Successfully analyzed: 9
+   • Excluded from analysis: 4
+🗂️ Excluded Room Types:
+   • other: 4 room(s)
+════════════════════════════════════════════════════════════
+✅ PIPELINE COMPLETE!
+════════════════════════════════════════════════════════════
+📁 Results saved to: timeline.json
+📊 Final Summary:
+   • Filtered rooms: 9 (analyzed for area)
+   • Other rooms: 4 (not analyzed)
+   • Total property area: 1170 sq ft
+   • Data structure includes:
+     - Selected best images for each room
+     - Area estimations with confidence levels
+     - Complete frame listings for all rooms
+🎉 Analysis complete! Check timeline.json for full results.
+════════════════════════════════════════════════════════════

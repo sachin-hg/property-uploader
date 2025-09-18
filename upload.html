@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Property Video Upload & Analysis</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+      }
+
+      .upload-container {
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        max-width: 600px;
+        width: 100%;
+        overflow: hidden;
+        transition: transform 0.3s ease;
+      }
+
+      .upload-header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 40px 30px;
+        text-align: center;
+      }
+
+      .upload-header h1 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+        font-weight: 300;
+      }
+
+      .upload-header p {
+        font-size: 1.1rem;
+        opacity: 0.9;
+      }
+
+      .upload-body {
+        padding: 40px;
+      }
+
+      .drop-zone {
+        border: 3px dashed #667eea;
+        border-radius: 15px;
+        padding: 60px 20px;
+        text-align: center;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        background: #f8f9fa;
+      }
+
+      .drop-zone:hover {
+        background: #e8eaf6;
+        border-color: #764ba2;
+      }
+
+      .drop-zone.dragover {
+        background: #e8eaf6;
+        border-color: #764ba2;
+        transform: scale(1.02);
+      }
+
+      .drop-zone-icon {
+        font-size: 4rem;
+        margin-bottom: 20px;
+      }
+
+      .drop-zone-text {
+        font-size: 1.2rem;
+        color: #333;
+        margin-bottom: 10px;
+      }
+
+      .drop-zone-subtext {
+        font-size: 0.9rem;
+        color: #666;
+      }
+
+      #file-input {
+        display: none;
+      }
+
+      .file-info {
+        display: none;
+        background: #f8f9fa;
+        border-radius: 10px;
+        padding: 20px;
+        margin-top: 20px;
+      }
+
+      .file-info.active {
+        display: block;
+      }
+
+      .file-name {
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 10px;
+      }
+
+      .file-size {
+        color: #666;
+        font-size: 0.9rem;
+      }
+
+      .upload-button {
+        display: none;
+        width: 100%;
+        padding: 15px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        border: none;
+        border-radius: 10px;
+        font-size: 1.1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: transform 0.3s ease;
+        margin-top: 20px;
+      }
+
+      .upload-button.active {
+        display: block;
+      }
+
+      .upload-button:hover {
+        transform: scale(1.02);
+      }
+
+      .upload-button:disabled {
+        opacity: 0.7;
+        cursor: not-allowed;
+      }
+
+      .progress-container {
+        display: none;
+        margin-top: 30px;
+      }
+
+      .progress-container.active {
+        display: block;
+      }
+
+      .progress-bar-bg {
+        background: #e0e0e0;
+        border-radius: 10px;
+        height: 10px;
+        overflow: hidden;
+        margin-bottom: 10px;
+      }
+
+      .progress-bar {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        height: 100%;
+        width: 0;
+        transition: width 0.3s ease;
+        border-radius: 10px;
+      }
+
+      .progress-text {
+        text-align: center;
+        color: #666;
+        font-size: 0.9rem;
+      }
+
+      .status-message {
+        display: none;
+        padding: 20px;
+        border-radius: 10px;
+        margin-top: 20px;
+        text-align: center;
+      }
+
+      .status-message.active {
+        display: block;
+      }
+
+      .status-message.success {
+        background: #d4edda;
+        color: #155724;
+        border: 1px solid #c3e6cb;
+      }
+
+      .status-message.error {
+        background: #f8d7da;
+        color: #721c24;
+        border: 1px solid #f5c6cb;
+      }
+
+      .status-message.processing {
+        background: #cce5ff;
+        color: #004085;
+        border: 1px solid #b8daff;
+      }
+
+      .view-results-button {
+        flex: 1;
+        padding: 15px;
+        background: #28a745;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        font-size: 1.1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: transform 0.3s ease;
+        text-decoration: none;
+        text-align: center;
+      }
+
+      .view-results-button:hover {
+        transform: scale(1.02);
+        background: #218838;
+      }
+
+      .spinner {
+        display: inline-block;
+        width: 20px;
+        height: 20px;
+        border: 3px solid rgba(255, 255, 255, 0.3);
+        border-radius: 50%;
+        border-top-color: white;
+        animation: spin 1s ease-in-out infinite;
+        margin-right: 10px;
+      }
+
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      .requirements {
+        background: #fff3cd;
+        border: 1px solid #ffeeba;
+        border-radius: 10px;
+        padding: 15px;
+        margin-bottom: 20px;
+        color: #856404;
+      }
+
+      .requirements h3 {
+        margin-bottom: 10px;
+        font-size: 1.1rem;
+      }
+
+      .requirements ul {
+        margin-left: 20px;
+        font-size: 0.9rem;
+      }
+
+      .requirements li {
+        margin-bottom: 5px;
+      }
+
+      .processing-steps {
+        display: none;
+        margin-top: 20px;
+        background: #f8f9fa;
+        border-radius: 10px;
+        padding: 20px;
+      }
+
+      .processing-steps.active {
+        display: block;
+      }
+
+      .step {
+        display: flex;
+        align-items: center;
+        margin-bottom: 15px;
+        opacity: 0.5;
+      }
+
+      .step.active {
+        opacity: 1;
+      }
+
+      .step.completed {
+        opacity: 1;
+      }
+
+      .step-icon {
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        background: #e0e0e0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 15px;
+        font-size: 0.9rem;
+      }
+
+      .step.active .step-icon {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        animation: pulse 1.5s ease-in-out infinite;
+      }
+
+      .step.completed .step-icon {
+        background: #28a745;
+        color: white;
+      }
+
+      @keyframes pulse {
+        0%,
+        100% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.1);
+        }
+      }
+
+      .step-text {
+        flex: 1;
+      }
+
+      .step-title {
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 3px;
+      }
+
+      .step-description {
+        font-size: 0.85rem;
+        color: #666;
+      }
+
+      .console-output {
+        display: none;
+        background: #1e1e1e;
+        color: #00ff00;
+        font-family: 'Courier New', monospace;
+        font-size: 0.82rem;
+        padding: 15px;
+        border-radius: 10px;
+        margin-top: 20px;
+        height: 350px; /* Increased height for more lines */
+        overflow-y: auto;
+        white-space: pre-wrap;
+        word-wrap: break-word;
+        line-height: 1.3;
+        border: 2px solid #333;
+        box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.3);
+      }
+
+      .console-output.active {
+        display: block;
+      }
+
+      .console-line {
+        margin: 1px 0;
+        padding: 2px 0;
+        opacity: 0.85;
+        transition: all 0.3s ease;
+      }
+
+      .console-line.latest {
+        opacity: 1;
+        color: #40ff40;
+        font-weight: 600;
+        background: rgba(0, 255, 0, 0.05);
+        padding-left: 5px;
+        border-left: 3px solid #00ff00;
+      }
+
+      .console-line.error {
+        color: #ff6b6b;
+      }
+
+      .console-line.success {
+        color: #4ecdc4;
+      }
+
+      .console-line.warning {
+        color: #ffe66d;
+      }
+
+      .progress-percentage {
+        float: right;
+        font-weight: 600;
+        color: #667eea;
+      }
+
+      .action-buttons {
+        display: none;
+        margin-top: 20px;
+        gap: 10px;
+      }
+
+      .action-buttons.active {
+        display: flex;
+      }
+
+      .download-log-button {
+        flex: 1;
+        padding: 12px;
+        background: #6c757d;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        text-decoration: none;
+        text-align: center;
+        transition: transform 0.3s ease, background 0.3s ease;
+      }
+
+      .download-log-button:hover {
+        transform: scale(1.02);
+        background: #5a6268;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="upload-container">
+      <div class="upload-header">
+        <h1>🏡 Property Video Analysis</h1>
+        <p>Upload your property video for AI-powered room analysis</p>
+      </div>
+
+      <div class="upload-body">
+        <div class="requirements">
+          <h3>📋 Requirements:</h3>
+          <ul>
+            <li>Video format: MP4, MOV, AVI</li>
+            <li>Max file size: 500MB</li>
+            <li>Recommended: Clear, well-lit footage of all rooms</li>
+            <li>Processing may take 5-10 minutes depending on video length</li>
+          </ul>
+        </div>
+
+        <div class="drop-zone" id="drop-zone">
+          <div class="drop-zone-icon">📹</div>
+          <div class="drop-zone-text">
+            Drop your video here or click to browse
+          </div>
+          <div class="drop-zone-subtext">
+            Supported formats: MP4, MOV, AVI (Max 500MB)
+          </div>
+          <input type="file" id="file-input" accept="video/*" />
+        </div>
+
+        <div class="file-info" id="file-info">
+          <div class="file-name" id="file-name"></div>
+          <div class="file-size" id="file-size"></div>
+        </div>
+
+        <button class="upload-button" id="upload-button">
+          Upload and Analyze
+        </button>
+
+        <div class="processing-steps" id="processing-steps">
+          <div class="step" id="step-upload">
+            <div class="step-icon">📤</div>
+            <div class="step-text">
+              <div class="step-title">Uploading Video</div>
+              <div class="step-description">Transferring video to server</div>
+            </div>
+          </div>
+          <div class="step" id="step-extract">
+            <div class="step-icon">🎬</div>
+            <div class="step-text">
+              <div class="step-title">Extracting Frames</div>
+              <div class="step-description">Extracting frames from video</div>
+            </div>
+          </div>
+          <div class="step" id="step-classify">
+            <div class="step-icon">🤖</div>
+            <div class="step-text">
+              <div class="step-title">AI Classification</div>
+              <div class="step-description">
+                Identifying rooms and amenities
+              </div>
+            </div>
+          </div>
+          <div class="step" id="step-analyze">
+            <div class="step-icon">📊</div>
+            <div class="step-text">
+              <div class="step-title">Area Analysis</div>
+              <div class="step-description">
+                Estimating room areas and selecting best images
+              </div>
+            </div>
+          </div>
+          <div class="step" id="step-complete">
+            <div class="step-icon">✅</div>
+            <div class="step-text">
+              <div class="step-title">Complete</div>
+              <div class="step-description">Analysis ready for viewing</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="progress-container" id="progress-container">
+          <div class="progress-bar-bg">
+            <div class="progress-bar" id="progress-bar"></div>
+          </div>
+          <div class="progress-text" id="progress-text">
+            Uploading...
+            <span class="progress-percentage" id="progress-percentage"></span>
+          </div>
+        </div>
+
+        <div class="console-output" id="console-output">
+          <div id="console-content"></div>
+        </div>
+
+        <div class="status-message" id="status-message"></div>
+
+        <div class="action-buttons" id="action-buttons">
+          <a
+            href="/viewer"
+            class="view-results-button"
+            id="view-results-button"
+          >
+            View Analysis Results →
+          </a>
+          <a
+            href="/processing-log"
+            download="processing.log"
+            class="download-log-button"
+          >
+            📥 Download Processing Log
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      class VideoUploader {
+        constructor() {
+          this.selectedFile = null
+          this.processingInterval = null
+          this.initElements()
+          this.initEventListeners()
+        }
+
+        initElements() {
+          this.dropZone = document.getElementById('drop-zone')
+          this.fileInput = document.getElementById('file-input')
+          this.fileInfo = document.getElementById('file-info')
+          this.fileName = document.getElementById('file-name')
+          this.fileSize = document.getElementById('file-size')
+          this.uploadButton = document.getElementById('upload-button')
+          this.progressContainer = document.getElementById('progress-container')
+          this.progressBar = document.getElementById('progress-bar')
+          this.progressText = document.getElementById('progress-text')
+          this.progressPercentage = document.getElementById(
+            'progress-percentage'
+          )
+          this.statusMessage = document.getElementById('status-message')
+          this.actionButtons = document.getElementById('action-buttons')
+          this.viewResultsButton = document.getElementById(
+            'view-results-button'
+          )
+          this.processingSteps = document.getElementById('processing-steps')
+          this.consoleOutput = document.getElementById('console-output')
+          this.consoleContent = document.getElementById('console-content')
+        }
+
+        initEventListeners() {
+          // Click to select file
+          this.dropZone.addEventListener('click', () => {
+            this.fileInput.click()
+          })
+
+          // File input change
+          this.fileInput.addEventListener('change', e => {
+            if (e.target.files.length > 0) {
+              this.handleFile(e.target.files[0])
+            }
+          })
+
+          // Drag and drop
+          this.dropZone.addEventListener('dragover', e => {
+            e.preventDefault()
+            this.dropZone.classList.add('dragover')
+          })
+
+          this.dropZone.addEventListener('dragleave', () => {
+            this.dropZone.classList.remove('dragover')
+          })
+
+          this.dropZone.addEventListener('drop', e => {
+            e.preventDefault()
+            this.dropZone.classList.remove('dragover')
+
+            if (e.dataTransfer.files.length > 0) {
+              this.handleFile(e.dataTransfer.files[0])
+            }
+          })
+
+          // Upload button
+          this.uploadButton.addEventListener('click', () => {
+            this.uploadVideo()
+          })
+        }
+
+        handleFile(file) {
+          // Validate file type
+          if (!file.type.startsWith('video/')) {
+            this.showStatus('Please select a valid video file', 'error')
+            return
+          }
+
+          // Validate file size (500MB)
+          if (file.size > 500 * 1024 * 1024) {
+            this.showStatus('File size exceeds 500MB limit', 'error')
+            return
+          }
+
+          this.selectedFile = file
+          this.displayFileInfo(file)
+        }
+
+        displayFileInfo(file) {
+          this.fileName.textContent = file.name
+          this.fileSize.textContent = this.formatFileSize(file.size)
+          this.fileInfo.classList.add('active')
+          this.uploadButton.classList.add('active')
+        }
+
+        formatFileSize(bytes) {
+          if (bytes < 1024) return bytes + ' bytes'
+          if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + ' KB'
+          if (bytes < 1024 * 1024 * 1024)
+            return (bytes / (1024 * 1024)).toFixed(1) + ' MB'
+          return (bytes / (1024 * 1024 * 1024)).toFixed(1) + ' GB'
+        }
+
+        async uploadVideo() {
+          if (!this.selectedFile) return
+
+          // Disable upload button
+          this.uploadButton.disabled = true
+          this.uploadButton.innerHTML =
+            '<span class="spinner"></span>Uploading...'
+
+          // Show processing steps
+          this.processingSteps.classList.add('active')
+          this.updateStep('step-upload', 'active')
+
+          // Show progress
+          this.progressContainer.classList.add('active')
+          this.statusMessage.classList.remove('active')
+
+          const formData = new FormData()
+          formData.append('video', this.selectedFile)
+
+          try {
+            const xhr = new XMLHttpRequest()
+
+            // Upload progress
+            xhr.upload.addEventListener('progress', e => {
+              if (e.lengthComputable) {
+                const percentComplete = (e.loaded / e.total) * 100
+                this.updateProgress(percentComplete, 'Uploading video...')
+              }
+            })
+
+            // Upload complete
+            xhr.addEventListener('load', () => {
+              if (xhr.status === 200) {
+                const response = JSON.parse(xhr.responseText)
+                if (response.success) {
+                  this.updateProgress(100, 'Upload complete!')
+                  this.updateStep('step-upload', 'completed')
+                  this.updateStep('step-extract', 'active')
+                  this.startProcessingMonitor()
+                } else {
+                  this.showStatus('Upload failed: ' + response.error, 'error')
+                  this.resetUploadButton()
+                }
+              } else {
+                this.showStatus('Upload failed. Please try again.', 'error')
+                this.resetUploadButton()
+              }
+            })
+
+            // Upload error
+            xhr.addEventListener('error', () => {
+              this.showStatus(
+                'Upload failed. Please check your connection.',
+                'error'
+              )
+              this.resetUploadButton()
+            })
+
+            xhr.open('POST', '/upload-video')
+            xhr.send(formData)
+          } catch (error) {
+            console.error('Upload error:', error)
+            this.showStatus('Upload failed: ' + error.message, 'error')
+            this.resetUploadButton()
+          }
+        }
+
+        startProcessingMonitor() {
+          this.progressText.textContent = 'Processing video...'
+
+          // Check processing status every 2 seconds
+          this.processingInterval = setInterval(async () => {
+            try {
+              const response = await fetch('/processing-status')
+              const status = await response.json()
+
+              this.updateProcessingStatus(status)
+
+              if (status.status === 'completed' || status.status === 'error') {
+                this.stopProcessingMonitor()
+              }
+            } catch (error) {
+              console.error('Status check error:', error)
+            }
+          }, 2000)
+        }
+
+        updateProcessingStatus(status) {
+          // Show console output
+          if (!this.consoleOutput.classList.contains('active')) {
+            this.consoleOutput.classList.add('active')
+          }
+
+          // Update console logs with better formatting
+          if (status.logs && status.logs.length > 0) {
+            const logHtml = status.logs
+              .map((log, index) => {
+                // Determine line type based on content
+                let lineClass = 'console-line'
+                if (index === status.logs.length - 1) {
+                  lineClass += ' latest'
+                }
+                if (
+                  log.includes('ERROR') ||
+                  log.includes('Error') ||
+                  log.includes('❌')
+                ) {
+                  lineClass += ' error'
+                } else if (
+                  log.includes('✅') ||
+                  log.includes('✨') ||
+                  log.includes('complete')
+                ) {
+                  lineClass += ' success'
+                } else if (log.includes('⚠️') || log.includes('Warning')) {
+                  lineClass += ' warning'
+                }
+
+                // Format the log line
+                let formattedLog = this.escapeHtml(log)
+
+                // Make emojis slightly larger for better visibility
+                formattedLog = formattedLog.replace(
+                  /([\u{1F300}-\u{1F9FF}]|[\u{2600}-\u{26FF}]|[\u{2700}-\u{27BF}])/gu,
+                  '<span style="font-size: 1.1em;">$1</span>'
+                )
+
+                return `<div class="${lineClass}">${formattedLog}</div>`
+              })
+              .join('')
+
+            this.consoleContent.innerHTML = logHtml
+
+            // Smooth auto-scroll to bottom
+            requestAnimationFrame(() => {
+              this.consoleOutput.scrollTop = this.consoleOutput.scrollHeight
+            })
+          }
+
+          // Update progress percentage
+          if (status.progress) {
+            this.updateProgress(status.progress, status.message)
+            this.progressPercentage.textContent = `${status.progress}%`
+          } else {
+            this.progressText.innerHTML = status.message
+            this.progressPercentage.textContent = ''
+          }
+
+          // Update steps based on status message
+          if (status.message.includes('Extracting frames')) {
+            this.updateStep('step-extract', 'active')
+          } else if (status.message.includes('AI Classification')) {
+            this.updateStep('step-extract', 'completed')
+            this.updateStep('step-classify', 'active')
+          } else if (status.message.includes('Analyzing room')) {
+            this.updateStep('step-classify', 'completed')
+            this.updateStep('step-analyze', 'active')
+          } else if (status.message.includes('Preparing final output')) {
+            this.updateStep('step-analyze', 'completed')
+          } else if (status.message.includes('completed successfully')) {
+            this.updateStep('step-classify', 'completed')
+            this.updateStep('step-analyze', 'completed')
+            this.updateStep('step-complete', 'completed')
+
+            // Try to get property type from the timeline data
+            this.getPropertyType().then(propertyType => {
+              const successMessage = propertyType
+                ? `✅ Video analysis completed successfully! Property detected: ${propertyType}`
+                : '✅ Video analysis completed successfully!'
+              this.showStatus(successMessage, 'success')
+            })
+
+            this.actionButtons.classList.add('active')
+            this.progressContainer.classList.remove('active')
+            this.consoleOutput.classList.remove('active')
+          } else if (status.status === 'error') {
+            this.showStatus('❌ ' + status.message, 'error')
+            this.resetUploadButton()
+            this.progressContainer.classList.remove('active')
+          }
+        }
+
+        escapeHtml(text) {
+          const div = document.createElement('div')
+          div.textContent = text
+          return div.innerHTML
+        }
+
+        updateStep(stepId, state) {
+          const step = document.getElementById(stepId)
+          if (step) {
+            step.classList.remove('active', 'completed')
+            if (state) {
+              step.classList.add(state)
+            }
+          }
+        }
+
+        stopProcessingMonitor() {
+          if (this.processingInterval) {
+            clearInterval(this.processingInterval)
+            this.processingInterval = null
+          }
+        }
+
+        updateProgress(percent, text) {
+          this.progressBar.style.width = percent + '%'
+          // Only update the text part, not the percentage span
+          const textNode = this.progressText.firstChild
+          if (textNode && textNode.nodeType === 3) {
+            textNode.textContent = text || 'Processing...'
+          } else {
+            this.progressText.insertBefore(
+              document.createTextNode(text || 'Processing...'),
+              this.progressPercentage
+            )
+          }
+        }
+
+        showStatus(message, type) {
+          this.statusMessage.textContent = message
+          this.statusMessage.className = `status-message active ${type}`
+        }
+
+        resetUploadButton() {
+          this.uploadButton.disabled = false
+          this.uploadButton.innerHTML = 'Upload and Analyze'
+        }
+
+        async getPropertyType() {
+          try {
+            const response = await fetch('/timeline-data')
+            if (response.ok) {
+              const data = await response.json()
+
+              // Count room types
+              let bedroomCount = 0
+              let livingRoomCount = 0
+              let kitchenCount = 0
+              let bathroomCount = 0
+
+              const allRooms = [
+                ...(data.filteredRooms || []),
+                ...(data.otherRooms || [])
+              ]
+
+              allRooms.forEach(room => {
+                const roomId = room.room_id.toLowerCase()
+                const roomType = (
+                  room.room_type ||
+                  roomId.replace(/[0-9]/g, '').replace(/_main/g, '').trim()
+                ).toLowerCase()
+
+                if (roomType.includes('bedroom')) {
+                  bedroomCount++
+                } else if (
+                  roomType.includes('living room') ||
+                  roomType.includes('living')
+                ) {
+                  livingRoomCount++
+                } else if (roomType.includes('kitchen')) {
+                  kitchenCount++
+                } else if (roomType.includes('bathroom')) {
+                  bathroomCount++
+                }
+              })
+
+              // Determine property type
+              let propertyType = ''
+
+              if (livingRoomCount >= 1) {
+                if (bedroomCount === 1) {
+                  propertyType = '1 BHK'
+                } else if (bedroomCount === 2) {
+                  propertyType = '2 BHK'
+                } else if (bedroomCount === 3) {
+                  propertyType = '3 BHK'
+                } else if (bedroomCount === 4) {
+                  propertyType = '4 BHK'
+                } else if (bedroomCount > 4) {
+                  propertyType = `${bedroomCount} BHK`
+                }
+              } else if (bedroomCount === 1 && kitchenCount >= 1) {
+                propertyType = '1 RK'
+              }
+
+              if (propertyType && bathroomCount > 0) {
+                propertyType += ` + ${bathroomCount}T`
+              }
+
+              return propertyType
+            }
+          } catch (error) {
+            console.error('Error fetching property type:', error)
+            return null
+          }
+        }
+      }
+
+      // Initialize uploader when page loads
+      document.addEventListener('DOMContentLoaded', () => {
+        new VideoUploader()
+      })
+    </script>
+  </body>
+</html>

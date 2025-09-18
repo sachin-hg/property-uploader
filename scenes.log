@@ -1,0 +1,30 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'input.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42isom
+  Duration: 00:03:23.20, start: 0.000000, bitrate: 1227 kb/s
+  Stream #0:0[0x1](und): Video: h264 (Baseline) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 464x832, 1160 kb/s, 59.94 fps, 59.94 tbr, 600 tbn (default)
+    Metadata:
+      vendor_id       : [0][0][0][0]
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 63 kb/s (default)
+    Metadata:
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x138858000] deprecated pixel format used, make sure you did set range correctly
+Output #0, image2, to 'frames/scene-%03d.jpg':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp42isom
+    encoder         : Lavf62.3.100
+  Stream #0:0(und): Video: mjpeg, yuvj420p(pc, bt709, progressive), 640x1148, q=2-31, 200 kb/s, 1 fps, 1 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 mjpeg
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=   64 fps=0.0 q=2.0 size=N/A time=00:01:04.00 bitrate=N/A speed= 127x elapsed=0:00:00.50    frame=  134 fps=133 q=2.0 size=N/A time=00:02:14.00 bitrate=N/A speed= 133x elapsed=0:00:01.01    [out#0/image2 @ 0x60000318c000] video:8003KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=  203 fps=136 q=2.0 Lsize=N/A time=00:03:23.00 bitrate=N/A speed= 136x elapsed=0:00:01.49    
