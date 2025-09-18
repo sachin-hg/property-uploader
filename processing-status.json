@@ -1,10 +1,9 @@
 {
-  "status": "completed",
-  "message": "Processing completed successfully!",
-  "progress": 100,
+  "status": "error",
+  "message": "Processing failed: Process exited with code 1",
+  "progress": null,
   "logs": [
-    "Analysis complete!",
-    "Results saved to timeline.json"
+    "Process exited with code 1"
   ],
-  "timestamp": "2025-09-18T18:15:24.712Z"
+  "timestamp": "2025-09-18T18:37:44.336Z"
 }

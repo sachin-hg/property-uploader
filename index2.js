@@ -165,7 +165,17 @@ async function classifyFrames () {
             content: [
               {
                 type: 'text',
-                text: `Analyze this property image and provide a detailed assessment.
+                text: `Identify the room type (living room, bedroom, bathroom, kitchen, balcony, exterior, hallway, other). detect amenities present such as: refrigerator, TV, TV unit, wardrobe, AC, fans, chimney, hob, bed, sofa, table, curtains, geyser, mirrors, modular kitchen fittings, carpet, study table, washing machine, etc. Respond with a parsable json object with the room type & an array of amenities if visible in the image
+                RESPONSE FORMAT:
+Provide a JSON object with:
+{
+  "room_type": "exact room type from the list above",
+  "amenities": ["list", "all", "visible", "amenities", "be", "specific"],
+  "confidence": "high/medium/low based on image clarity",
+  "additional_notes": "any relevant observations about room condition or special features"
+}
+                `,
+                text2: `Analyze this property image and provide a detailed assessment.
 
 ROOM TYPE CLASSIFICATION:
 Identify the room type from the following categories:
