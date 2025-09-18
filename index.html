@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Timeline Carousel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .carousel-container {
+            max-width: 1200px;
+            width: 100%;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .carousel-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .carousel-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 300;
+        }
+
+        .carousel-header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .carousel-wrapper {
+            position: relative;
+            height: 500px;
+            overflow: hidden;
+        }
+
+        .carousel-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transform: translateX(100%);
+            transition: all 0.5s ease-in-out;
+            display: flex;
+            align-items: center;
+            padding: 40px;
+        }
+
+        .carousel-slide.active {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .carousel-slide.prev {
+            transform: translateX(-100%);
+        }
+
+        .slide-content {
+            display: flex;
+            width: 100%;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .slide-image {
+            flex: 1;
+            max-width: 500px;
+            height: 400px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .slide-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .slide-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .slide-info {
+            flex: 1;
+            padding: 20px;
+        }
+
+        .scene-number {
+            font-size: 1.2rem;
+            color: #667eea;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .room-type {
+            font-size: 2rem;
+            color: #333;
+            margin-bottom: 20px;
+            text-transform: capitalize;
+            font-weight: 300;
+        }
+
+        .amenities-section {
+            margin-bottom: 20px;
+        }
+
+        .amenities-title {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        .amenities-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .amenity-tag {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            text-transform: capitalize;
+        }
+
+        .no-amenities {
+            color: #999;
+            font-style: italic;
+        }
+
+        .carousel-controls {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.9);
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: #667eea;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .carousel-controls:hover {
+            background: white;
+            transform: translateY(-50%) scale(1.1);
+        }
+
+        .prev-btn {
+            left: 20px;
+        }
+
+        .next-btn {
+            right: 20px;
+        }
+
+        .carousel-indicators {
+            display: flex;
+            justify-content: center;
+            padding: 30px;
+            gap: 10px;
+        }
+
+        .indicator {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #ddd;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .indicator.active {
+            background: #667eea;
+            transform: scale(1.2);
+        }
+
+        .carousel-footer {
+            background: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 50px;
+            color: #666;
+        }
+
+        @media (max-width: 768px) {
+            .slide-content {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .slide-image {
+                max-width: 100%;
+                height: 250px;
+            }
+
+            .carousel-header h1 {
+                font-size: 2rem;
+            }
+
+            .room-type {
+                font-size: 1.5rem;
+            }
+
+            .carousel-controls {
+                width: 40px;
+                height: 40px;
+                font-size: 1.2rem;
+            }
+
+            .prev-btn {
+                left: 10px;
+            }
+
+            .next-btn {
+                right: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="carousel-container">
+        <div class="carousel-header">
+            <h1>Property Timeline</h1>
+            <p>Explore each scene with room details and amenities</p>
+        </div>
+        
+        <div class="carousel-wrapper">
+            <div class="loading" id="loading">
+                Loading timeline data...
+            </div>
+        </div>
+        
+        <div class="carousel-footer">
+            <span id="scene-counter">Scene 1 of 191</span>
+        </div>
+    </div>
+
+    <script>
+        class TimelineCarousel {
+            constructor() {
+                this.timelineData = [];
+                this.currentIndex = 0;
+                this.carouselWrapper = document.querySelector('.carousel-wrapper');
+                this.sceneCounter = document.getElementById('scene-counter');
+                this.loading = document.getElementById('loading');
+                
+                this.init();
+            }
+
+            async init() {
+                try {
+                    await this.loadTimelineData();
+                    this.createCarousel();
+                    this.setupControls();
+                    this.updateSceneCounter();
+                } catch (error) {
+                    console.error('Error initializing carousel:', error);
+                    this.showError('Failed to load timeline data');
+                }
+            }
+
+            async loadTimelineData() {
+                const response = await fetch('timeline.json');
+                if (!response.ok) {
+                    throw new Error('Failed to fetch timeline data');
+                }
+                this.timelineData = await response.json();
+            }
+
+            createCarousel() {
+                this.loading.style.display = 'none';
+                
+                this.timelineData.forEach((scene, index) => {
+                    const slide = this.createSlide(scene, index);
+                    this.carouselWrapper.appendChild(slide);
+                });
+
+                // Show first slide
+                const firstSlide = this.carouselWrapper.querySelector('.carousel-slide');
+                if (firstSlide) {
+                    firstSlide.classList.add('active');
+                }
+
+                this.createIndicators();
+            }
+
+            createSlide(scene, index) {
+                const slide = document.createElement('div');
+                slide.className = 'carousel-slide';
+                slide.dataset.index = index;
+
+                const roomType = scene.room.room_type || scene.room.roomType || 'Unknown';
+                const amenities = scene.room.amenities || [];
+
+                slide.innerHTML = `
+                    <div class="slide-content">
+                        <div class="slide-image">
+                            <img src="frames/${scene.frame}" alt="Scene ${scene.scene}" 
+                                 onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTAwIiBoZWlnaHQ9IjQwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZGRkIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzk5OSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPkltYWdlIG5vdCBmb3VuZDwvdGV4dD48L3N2Zz4='">
+                        </div>
+                        <div class="slide-info">
+                            <div class="scene-number">Scene ${scene.scene}</div>
+                            <div class="room-type">${roomType}</div>
+                            <div class="amenities-section">
+                                <div class="amenities-title">Amenities:</div>
+                                <div class="amenities-list">
+                                    ${amenities.length > 0 
+                                        ? amenities.map(amenity => `<span class="amenity-tag">${amenity}</span>`).join('')
+                                        : '<span class="no-amenities">No amenities listed</span>'
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+
+                return slide;
+            }
+
+            createIndicators() {
+                const indicatorsContainer = document.createElement('div');
+                indicatorsContainer.className = 'carousel-indicators';
+
+                // Create indicators (limit to 20 for performance)
+                const maxIndicators = Math.min(20, this.timelineData.length);
+                for (let i = 0; i < maxIndicators; i++) {
+                    const indicator = document.createElement('div');
+                    indicator.className = 'indicator';
+                    if (i === 0) indicator.classList.add('active');
+                    
+                    indicator.addEventListener('click', () => {
+                        this.goToSlide(i);
+                    });
+                    
+                    indicatorsContainer.appendChild(indicator);
+                }
+
+                this.carouselWrapper.appendChild(indicatorsContainer);
+            }
+
+            setupControls() {
+                // Previous button
+                const prevBtn = document.createElement('button');
+                prevBtn.className = 'carousel-controls prev-btn';
+                prevBtn.innerHTML = '‹';
+                prevBtn.addEventListener('click', () => this.previousSlide());
+                this.carouselWrapper.appendChild(prevBtn);
+
+                // Next button
+                const nextBtn = document.createElement('button');
+                nextBtn.className = 'carousel-controls next-btn';
+                nextBtn.innerHTML = '›';
+                nextBtn.addEventListener('click', () => this.nextSlide());
+                this.carouselWrapper.appendChild(nextBtn);
+
+                // Keyboard navigation
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'ArrowLeft') this.previousSlide();
+                    if (e.key === 'ArrowRight') this.nextSlide();
+                });
+            }
+
+            goToSlide(index) {
+                if (index < 0 || index >= this.timelineData.length) return;
+
+                const slides = this.carouselWrapper.querySelectorAll('.carousel-slide');
+                const indicators = this.carouselWrapper.querySelectorAll('.indicator');
+
+                // Remove active class from current slide
+                slides[this.currentIndex].classList.remove('active');
+                indicators[Math.floor(this.currentIndex / (this.timelineData.length / indicators.length))]?.classList.remove('active');
+
+                this.currentIndex = index;
+
+                // Add active class to new slide
+                slides[this.currentIndex].classList.add('active');
+                const indicatorIndex = Math.floor(this.currentIndex / (this.timelineData.length / indicators.length));
+                indicators[indicatorIndex]?.classList.add('active');
+
+                this.updateSceneCounter();
+            }
+
+            nextSlide() {
+                const nextIndex = (this.currentIndex + 1) % this.timelineData.length;
+                this.goToSlide(nextIndex);
+            }
+
+            previousSlide() {
+                const prevIndex = this.currentIndex === 0 ? this.timelineData.length - 1 : this.currentIndex - 1;
+                this.goToSlide(prevIndex);
+            }
+
+            updateSceneCounter() {
+                this.sceneCounter.textContent = `Scene ${this.currentIndex + 1} of ${this.timelineData.length}`;
+            }
+
+            showError(message) {
+                this.loading.innerHTML = `<div style="color: #e74c3c;">${message}</div>`;
+            }
+        }
+
+        // Initialize carousel when page loads
+        document.addEventListener('DOMContentLoaded', () => {
+            new TimelineCarousel();
+        });
+    </script>
+</body>
+</html>

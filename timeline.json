@@ -1,0 +1,4608 @@
+{
+  "timeline": [
+    {
+      "scene": 1,
+      "room": {
+        "room_type": "exterior",
+        "amenities": [
+          "AC"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-001.jpg"
+    },
+    {
+      "scene": 2,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-002.jpg"
+    },
+    {
+      "scene": 3,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-003.jpg"
+    },
+    {
+      "scene": 4,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-004.jpg"
+    },
+    {
+      "scene": 5,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "refrigerator"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-005.jpg"
+    },
+    {
+      "scene": 6,
+      "room": {
+        "room_type": "other",
+        "amenities": [
+          "refrigerator"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-006.jpg"
+    },
+    {
+      "scene": 7,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "refrigerator",
+          "modular kitchen fittings"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-007.jpg"
+    },
+    {
+      "scene": 8,
+      "room": {
+        "roomType": "living room",
+        "amenities": [
+          "refrigerator",
+          "sofa",
+          "table"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-008.jpg"
+    },
+    {
+      "scene": 9,
+      "room": {
+        "room_type": "other",
+        "amenities": [
+          "refrigerator",
+          "shelf"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-009.jpg"
+    },
+    {
+      "scene": 10,
+      "room": {
+        "room_type": "living room",
+        "amenities": [
+          "sofa",
+          "TV unit"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-010.jpg"
+    },
+    {
+      "scene": 11,
+      "room": {
+        "room_type": "living room",
+        "amenities": [
+          "AC",
+          "sofa"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-011.jpg"
+    },
+    {
+      "scene": 12,
+      "room": {
+        "room_type": "living room",
+        "amenities": [
+          "AC",
+          "sofa"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-012.jpg"
+    },
+    {
+      "scene": 13,
+      "room": {
+        "room_type": "other",
+        "amenities": [
+          "chair"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-013.jpg"
+    },
+    {
+      "scene": 14,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "refrigerator",
+          "modular kitchen fittings",
+          "washing machine"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-014.jpg"
+    },
+    {
+      "scene": 15,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-015.jpg"
+    },
+    {
+      "scene": 16,
+      "room": {
+        "room_type": "bedroom",
+        "amenities": [
+          "bed",
+          "curtains"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-016.jpg"
+    },
+    {
+      "scene": 17,
+      "room": {
+        "room_type": "bedroom",
+        "amenities": [
+          "bed",
+          "curtains",
+          "fan"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-017.jpg"
+    },
+    {
+      "scene": 18,
+      "room": {
+        "room_type": "bedroom",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-018.jpg"
+    },
+    {
+      "scene": 19,
+      "room": {
+        "roomType": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-019.jpg"
+    },
+    {
+      "scene": 20,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "refrigerator",
+          "modular kitchen fittings"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-020.jpg"
+    },
+    {
+      "scene": 21,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "refrigerator",
+          "hob",
+          "modular kitchen fittings",
+          "washing machine"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-021.jpg"
+    },
+    {
+      "scene": 22,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-022.jpg"
+    },
+    {
+      "scene": 23,
+      "room": {
+        "room_type": "bedroom",
+        "amenities": [
+          "bed",
+          "curtains"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-023.jpg"
+    },
+    {
+      "scene": 24,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-024.jpg"
+    },
+    {
+      "scene": 25,
+      "room": {
+        "room_type": "hallway",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-025.jpg"
+    },
+    {
+      "scene": 26,
+      "room": {
+        "room_type": "living room",
+        "amenities": [
+          "sofa",
+          "curtains",
+          "fan"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-026.jpg"
+    },
+    {
+      "scene": 27,
+      "room": {
+        "room_type": "living room",
+        "amenities": [
+          "sofa",
+          "table",
+          "curtains",
+          "fan"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-027.jpg"
+    },
+    {
+      "scene": 28,
+      "room": {
+        "room_type": "living room",
+        "amenities": [
+          "sofa",
+          "table",
+          "curtains",
+          "AC",
+          "ceiling fan"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-028.jpg"
+    },
+    {
+      "scene": 29,
+      "room": {
+        "room_type": "living room",
+        "amenities": [
+          "sofa",
+          "table",
+          "AC"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-029.jpg"
+    },
+    {
+      "scene": 30,
+      "room": {
+        "room_type": "living room",
+        "amenities": [
+          "sofa"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-030.jpg"
+    },
+    {
+      "scene": 31,
+      "room": {
+        "room_type": "living room",
+        "amenities": [
+          "sofa",
+          "AC",
+          "table"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-031.jpg"
+    },
+    {
+      "scene": 32,
+      "room": {
+        "room_type": "living room",
+        "amenities": [
+          "AC",
+          "sofa",
+          "table"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-032.jpg"
+    },
+    {
+      "scene": 33,
+      "room": {
+        "room_type": "living room",
+        "amenities": [
+          "sofa",
+          "curtains",
+          "table"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-033.jpg"
+    },
+    {
+      "scene": 34,
+      "room": {
+        "room_type": "bathroom",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-034.jpg"
+    },
+    {
+      "scene": 35,
+      "room": {
+        "roomType": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-035.jpg"
+    },
+    {
+      "scene": 36,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-036.jpg"
+    },
+    {
+      "scene": 37,
+      "room": {
+        "room_type": "hallway",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-037.jpg"
+    },
+    {
+      "scene": 38,
+      "room": {
+        "room_type": "hallway",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-038.jpg"
+    },
+    {
+      "scene": 39,
+      "room": {
+        "roomType": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-039.jpg"
+    },
+    {
+      "scene": 40,
+      "room": {
+        "room_type": "living room",
+        "amenities": [
+          "TV",
+          "TV unit",
+          "refrigerator"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-040.jpg"
+    },
+    {
+      "scene": 41,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "refrigerator",
+          "hob"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-041.jpg"
+    },
+    {
+      "scene": 42,
+      "room": {
+        "roomType": "other",
+        "amenities": [
+          "ceiling fan"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-042.jpg"
+    },
+    {
+      "scene": 43,
+      "room": {
+        "room_type": "other",
+        "amenities": [
+          "sofa"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-043.jpg"
+    },
+    {
+      "scene": 44,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "refrigerator",
+          "hob",
+          "modular kitchen fittings"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-044.jpg"
+    },
+    {
+      "scene": 45,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-045.jpg"
+    },
+    {
+      "scene": 46,
+      "room": {
+        "room_type": "bedroom",
+        "amenities": [
+          "bed",
+          "curtains"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-046.jpg"
+    },
+    {
+      "scene": 47,
+      "room": {
+        "room_type": "other",
+        "amenities": [
+          "AC",
+          "curtains"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-047.jpg"
+    },
+    {
+      "scene": 48,
+      "room": {
+        "roomType": "other",
+        "amenities": [
+          "AC",
+          "curtains"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-048.jpg"
+    },
+    {
+      "scene": 49,
+      "room": {
+        "room_type": "other",
+        "amenities": [
+          "curtains"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-049.jpg"
+    },
+    {
+      "scene": 50,
+      "room": {
+        "room_type": "other",
+        "amenities": [
+          "curtains"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-050.jpg"
+    },
+    {
+      "scene": 51,
+      "room": {
+        "roomType": "other",
+        "amenities": [
+          "curtains"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-051.jpg"
+    },
+    {
+      "scene": 52,
+      "room": {
+        "roomType": "bedroom",
+        "amenities": [
+          "bed"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-052.jpg"
+    },
+    {
+      "scene": 53,
+      "room": {
+        "room_type": "bedroom",
+        "amenities": [
+          "bed",
+          "pillow"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-053.jpg"
+    },
+    {
+      "scene": 54,
+      "room": {
+        "roomType": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-054.jpg"
+    },
+    {
+      "scene": 55,
+      "room": {
+        "roomType": "bedroom",
+        "amenities": [
+          "wardrobe",
+          "bed"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-055.jpg"
+    },
+    {
+      "scene": 56,
+      "room": {
+        "roomType": "hallway",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-056.jpg"
+    },
+    {
+      "scene": 57,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-057.jpg"
+    },
+    {
+      "scene": 58,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "modular kitchen fittings"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-058.jpg"
+    },
+    {
+      "scene": 59,
+      "room": {
+        "room_type": "bedroom",
+        "amenities": [
+          "bed"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-059.jpg"
+    },
+    {
+      "scene": 60,
+      "room": {
+        "room_type": "bedroom",
+        "amenities": [
+          "bed",
+          "curtains"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-060.jpg"
+    },
+    {
+      "scene": 61,
+      "room": {
+        "room_type": "bedroom",
+        "amenities": [
+          "bed"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-061.jpg"
+    },
+    {
+      "scene": 62,
+      "room": {
+        "room_type": "bedroom",
+        "amenities": [
+          "wardrobe",
+          "mirror"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-062.jpg"
+    },
+    {
+      "scene": 63,
+      "room": {
+        "roomType": "bedroom",
+        "amenities": [
+          "wardrobe",
+          "mirror"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-063.jpg"
+    },
+    {
+      "scene": 64,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-064.jpg"
+    },
+    {
+      "scene": 65,
+      "room": {
+        "room_type": "bathroom",
+        "amenities": [
+          "sink",
+          "shower"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-065.jpg"
+    },
+    {
+      "scene": 66,
+      "room": {
+        "room_type": "bathroom",
+        "amenities": [
+          "shower"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-066.jpg"
+    },
+    {
+      "scene": 67,
+      "room": {
+        "room_type": "bathroom",
+        "amenities": [
+          "geyser"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-067.jpg"
+    },
+    {
+      "scene": 68,
+      "room": {
+        "room_type": "bathroom",
+        "amenities": [
+          "toilet"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-068.jpg"
+    },
+    {
+      "scene": 69,
+      "room": {
+        "room_type": "bathroom",
+        "amenities": [
+          "cabinet"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-069.jpg"
+    },
+    {
+      "scene": 70,
+      "room": {
+        "room_type": "bathroom",
+        "amenities": [
+          "geyser",
+          "mirror",
+          "AC"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-070.jpg"
+    },
+    {
+      "scene": 71,
+      "room": {
+        "room_type": "hallway",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-071.jpg"
+    },
+    {
+      "scene": 72,
+      "room": {
+        "room_type": "other",
+        "amenities": [
+          "AC"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-072.jpg"
+    },
+    {
+      "scene": 73,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-073.jpg"
+    },
+    {
+      "scene": 74,
+      "room": {
+        "room_type": "living room",
+        "amenities": [
+          "sofa",
+          "fan"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-074.jpg"
+    },
+    {
+      "scene": 75,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-075.jpg"
+    },
+    {
+      "scene": 76,
+      "room": {
+        "room_type": "living room",
+        "amenities": [
+          "sofa",
+          "table"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-076.jpg"
+    },
+    {
+      "scene": 77,
+      "room": {
+        "room_type": "living room",
+        "amenities": [
+          "sofa",
+          "table",
+          "AC",
+          "fans",
+          "curtains"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-077.jpg"
+    },
+    {
+      "scene": 78,
+      "room": {
+        "room_type": "other",
+        "amenities": [
+          "AC"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-078.jpg"
+    },
+    {
+      "scene": 79,
+      "room": {
+        "room_type": "hallway",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-079.jpg"
+    },
+    {
+      "scene": 80,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "chimney",
+          "hob",
+          "modular kitchen fittings"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-080.jpg"
+    },
+    {
+      "scene": 81,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "refrigerator"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-081.jpg"
+    },
+    {
+      "scene": 82,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "refrigerator",
+          "washing machine"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-082.jpg"
+    },
+    {
+      "scene": 83,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "modular kitchen fittings",
+          "washing machine"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-083.jpg"
+    },
+    {
+      "scene": 84,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "refrigerator",
+          "washing machine"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-084.jpg"
+    },
+    {
+      "scene": 85,
+      "room": {
+        "roomType": "kitchen",
+        "amenities": [
+          "sink",
+          "storage cabinets"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-085.jpg"
+    },
+    {
+      "scene": 86,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "hob",
+          "modular kitchen fittings"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-086.jpg"
+    },
+    {
+      "scene": 87,
+      "room": {
+        "roomType": "kitchen",
+        "amenities": [
+          "hob",
+          "chimney",
+          "TV",
+          "modular kitchen fittings"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-087.jpg"
+    },
+    {
+      "scene": 88,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "chimney",
+          "hob",
+          "modular kitchen fittings"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-088.jpg"
+    },
+    {
+      "scene": 89,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "hob",
+          "TV",
+          "modular kitchen fittings"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-089.jpg"
+    },
+    {
+      "scene": 90,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-090.jpg"
+    },
+    {
+      "scene": 91,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "refrigerator",
+          "washing machine",
+          "modular kitchen fittings"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-091.jpg"
+    },
+    {
+      "scene": 92,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "modular kitchen fittings"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-092.jpg"
+    },
+    {
+      "scene": 93,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "modular kitchen fittings"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-093.jpg"
+    },
+    {
+      "scene": 94,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "modular kitchen fittings",
+          "sink"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-094.jpg"
+    },
+    {
+      "scene": 95,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "refrigerator",
+          "geyser"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-095.jpg"
+    },
+    {
+      "scene": 96,
+      "room": {
+        "roomType": "other",
+        "amenities": [
+          "sink"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-096.jpg"
+    },
+    {
+      "scene": 97,
+      "room": {
+        "room_type": "other",
+        "amenities": [
+          "sofa"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-097.jpg"
+    },
+    {
+      "scene": 98,
+      "room": {
+        "roomType": "bathroom",
+        "amenities": [
+          "wash basin",
+          "mirror"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-098.jpg"
+    },
+    {
+      "scene": 99,
+      "room": {
+        "room_type": "bathroom",
+        "amenities": [
+          "mirror",
+          "sink",
+          "shower"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-099.jpg"
+    },
+    {
+      "scene": 100,
+      "room": {
+        "room_type": "bathroom",
+        "amenities": [
+          "wash basin",
+          "mirror"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-100.jpg"
+    },
+    {
+      "scene": 101,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-101.jpg"
+    },
+    {
+      "scene": 102,
+      "room": {
+        "room_type": "bathroom",
+        "amenities": [
+          "geyser",
+          "fan"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-102.jpg"
+    },
+    {
+      "scene": 103,
+      "room": {
+        "room_type": "bathroom",
+        "amenities": [
+          "geyser",
+          "mirror"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-103.jpg"
+    },
+    {
+      "scene": 104,
+      "room": {
+        "room_type": "bathroom",
+        "amenities": [
+          "geyser",
+          "mirror",
+          "sink"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-104.jpg"
+    },
+    {
+      "scene": 105,
+      "room": {
+        "room_type": "bathroom",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-105.jpg"
+    },
+    {
+      "scene": 106,
+      "room": {
+        "room_type": "bathroom",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-106.jpg"
+    },
+    {
+      "scene": 107,
+      "room": {
+        "room_type": "bathroom",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-107.jpg"
+    },
+    {
+      "scene": 108,
+      "room": {
+        "room_type": "bathroom",
+        "amenities": [
+          "geyser",
+          "wash basin"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-108.jpg"
+    },
+    {
+      "scene": 109,
+      "room": {
+        "room_type": "bathroom",
+        "amenities": [
+          "mirror"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-109.jpg"
+    },
+    {
+      "scene": 110,
+      "room": {
+        "room_type": "bathroom",
+        "amenities": [
+          "toilet"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-110.jpg"
+    },
+    {
+      "scene": 111,
+      "room": {
+        "room_type": "bathroom",
+        "amenities": [
+          "toilet"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-111.jpg"
+    },
+    {
+      "scene": 112,
+      "room": {
+        "roomType": "kitchen",
+        "amenities": [
+          "refrigerator"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-112.jpg"
+    },
+    {
+      "scene": 113,
+      "room": {
+        "room_type": "hallway",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-113.jpg"
+    },
+    {
+      "scene": 114,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-114.jpg"
+    },
+    {
+      "scene": 115,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-115.jpg"
+    },
+    {
+      "scene": 116,
+      "room": {
+        "room_type": "bedroom",
+        "amenities": [
+          "bed"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-116.jpg"
+    },
+    {
+      "scene": 117,
+      "room": {
+        "room_type": "other",
+        "amenities": [
+          "wardrobe"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-117.jpg"
+    },
+    {
+      "scene": 118,
+      "room": {
+        "room_type": "bedroom",
+        "amenities": [
+          "bed",
+          "wardrobe"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-118.jpg"
+    },
+    {
+      "scene": 119,
+      "room": {
+        "roomType": "bedroom",
+        "amenities": [
+          "bed",
+          "AC",
+          "curtains"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-119.jpg"
+    },
+    {
+      "scene": 120,
+      "room": {
+        "room_type": "bedroom",
+        "amenities": [
+          "AC",
+          "bed",
+          "curtains"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-120.jpg"
+    },
+    {
+      "scene": 121,
+      "room": {
+        "room_type": "bedroom",
+        "amenities": [
+          "curtains",
+          "bed"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-121.jpg"
+    },
+    {
+      "scene": 122,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-122.jpg"
+    },
+    {
+      "scene": 123,
+      "room": {
+        "room_type": "hallway",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-123.jpg"
+    },
+    {
+      "scene": 124,
+      "room": {
+        "room_type": "hallway",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-124.jpg"
+    },
+    {
+      "scene": 125,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-125.jpg"
+    },
+    {
+      "scene": 126,
+      "room": {
+        "room_type": "other",
+        "amenities": [
+          "sofa"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-126.jpg"
+    },
+    {
+      "scene": 127,
+      "room": {
+        "room_type": "living room",
+        "amenities": [
+          "sofa",
+          "table",
+          "fan"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-127.jpg"
+    },
+    {
+      "scene": 128,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "refrigerator",
+          "modular kitchen fittings"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-128.jpg"
+    },
+    {
+      "scene": 129,
+      "room": {
+        "room_type": "bedroom",
+        "amenities": [
+          "bed",
+          "AC",
+          "mirror",
+          "curtains",
+          "table"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-129.jpg"
+    },
+    {
+      "scene": 130,
+      "room": {
+        "room_type": "bedroom",
+        "amenities": [
+          "bed",
+          "curtains"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-130.jpg"
+    },
+    {
+      "scene": 131,
+      "room": {
+        "room_type": "bedroom",
+        "amenities": [
+          "bed",
+          "curtains"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-131.jpg"
+    },
+    {
+      "scene": 132,
+      "room": {
+        "room_type": "bedroom",
+        "amenities": [
+          "AC",
+          "bed",
+          "curtains",
+          "mirror"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-132.jpg"
+    },
+    {
+      "scene": 133,
+      "room": {
+        "room_type": "bedroom",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-133.jpg"
+    },
+    {
+      "scene": 134,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-134.jpg"
+    },
+    {
+      "scene": 135,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-135.jpg"
+    },
+    {
+      "scene": 136,
+      "room": {
+        "room_type": "bedroom",
+        "amenities": [
+          "AC",
+          "bed",
+          "mirror"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-136.jpg"
+    },
+    {
+      "scene": 137,
+      "room": {
+        "roomType": "bedroom",
+        "amenities": [
+          "bed"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-137.jpg"
+    },
+    {
+      "scene": 138,
+      "room": {
+        "room_type": "bedroom",
+        "amenities": [
+          "bed",
+          "AC",
+          "curtains"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-138.jpg"
+    },
+    {
+      "scene": 139,
+      "room": {
+        "room_type": "hallway",
+        "amenities": [
+          "mirror",
+          "table"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-139.jpg"
+    },
+    {
+      "scene": 140,
+      "room": {
+        "room_type": "other",
+        "amenities": [
+          "shelf",
+          "stool"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-140.jpg"
+    },
+    {
+      "scene": 141,
+      "room": {
+        "roomType": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-141.jpg"
+    },
+    {
+      "scene": 142,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-142.jpg"
+    },
+    {
+      "scene": 143,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "refrigerator"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-143.jpg"
+    },
+    {
+      "scene": 144,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-144.jpg"
+    },
+    {
+      "scene": 145,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-145.jpg"
+    },
+    {
+      "scene": 146,
+      "room": {
+        "room_type": "living room",
+        "amenities": [
+          "sofa"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-146.jpg"
+    },
+    {
+      "scene": 147,
+      "room": {
+        "room_type": "living room",
+        "amenities": [
+          "sofa"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-147.jpg"
+    },
+    {
+      "scene": 148,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "refrigerator",
+          "shelves",
+          "modular kitchen fittings"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-148.jpg"
+    },
+    {
+      "scene": 149,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "refrigerator",
+          "modular kitchen fittings"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-149.jpg"
+    },
+    {
+      "scene": 150,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "washing machine",
+          "modular kitchen fittings"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-150.jpg"
+    },
+    {
+      "scene": 151,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "hob",
+          "refrigerator",
+          "modular kitchen fittings",
+          "washing machine"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-151.jpg"
+    },
+    {
+      "scene": 152,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "refrigerator",
+          "hob"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-152.jpg"
+    },
+    {
+      "scene": 153,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "hob",
+          "modular kitchen fittings"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-153.jpg"
+    },
+    {
+      "scene": 154,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "hob",
+          "chimney"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-154.jpg"
+    },
+    {
+      "scene": 155,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-155.jpg"
+    },
+    {
+      "scene": 156,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-156.jpg"
+    },
+    {
+      "scene": 157,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-157.jpg"
+    },
+    {
+      "scene": 158,
+      "room": {
+        "roomType": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-158.jpg"
+    },
+    {
+      "scene": 159,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-159.jpg"
+    },
+    {
+      "scene": 160,
+      "room": {
+        "roomType": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-160.jpg"
+    },
+    {
+      "scene": 161,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-161.jpg"
+    },
+    {
+      "scene": 162,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-162.jpg"
+    },
+    {
+      "scene": 163,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-163.jpg"
+    },
+    {
+      "scene": 164,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-164.jpg"
+    },
+    {
+      "scene": 165,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-165.jpg"
+    },
+    {
+      "scene": 166,
+      "room": {
+        "room_type": "hallway",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-166.jpg"
+    },
+    {
+      "scene": 167,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "modular kitchen fittings"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-167.jpg"
+    },
+    {
+      "scene": 168,
+      "room": {
+        "roomType": "kitchen",
+        "amenities": [
+          "modular kitchen fittings",
+          "sink"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-168.jpg"
+    },
+    {
+      "scene": 169,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "hob",
+          "modular kitchen fittings"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-169.jpg"
+    },
+    {
+      "scene": 170,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "hob"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-170.jpg"
+    },
+    {
+      "scene": 171,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "modular kitchen fittings",
+          "sink"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-171.jpg"
+    },
+    {
+      "scene": 172,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "modular kitchen fittings",
+          "sink"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-172.jpg"
+    },
+    {
+      "scene": 173,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "sink",
+          "kitchen cabinets"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-173.jpg"
+    },
+    {
+      "scene": 174,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "sink",
+          "cabinets",
+          "countertop"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-174.jpg"
+    },
+    {
+      "scene": 175,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "sink",
+          "modular kitchen fittings"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-175.jpg"
+    },
+    {
+      "scene": 176,
+      "room": {
+        "room_type": "living room",
+        "amenities": [
+          "sofa",
+          "table"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-176.jpg"
+    },
+    {
+      "scene": 177,
+      "room": {
+        "room_type": "living room",
+        "amenities": [
+          "sofa"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-177.jpg"
+    },
+    {
+      "scene": 178,
+      "room": {
+        "room_type": "living room",
+        "amenities": [
+          "sofa"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-178.jpg"
+    },
+    {
+      "scene": 179,
+      "room": {
+        "room_type": "other",
+        "amenities": [
+          "AC"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-179.jpg"
+    },
+    {
+      "scene": 180,
+      "room": {
+        "room_type": "kitchen",
+        "amenities": [
+          "refrigerator"
+        ]
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-180.jpg"
+    },
+    {
+      "scene": 181,
+      "room": {
+        "roomType": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-181.jpg"
+    },
+    {
+      "scene": 182,
+      "room": {
+        "room_type": "bathroom",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-182.jpg"
+    },
+    {
+      "scene": 183,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-183.jpg"
+    },
+    {
+      "scene": 184,
+      "room": {
+        "room_type": "hallway",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-184.jpg"
+    },
+    {
+      "scene": 185,
+      "room": {
+        "room_type": "hallway",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-185.jpg"
+    },
+    {
+      "scene": 186,
+      "room": {
+        "room_type": "hallway",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-186.jpg"
+    },
+    {
+      "scene": 187,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-187.jpg"
+    },
+    {
+      "scene": 188,
+      "room": {
+        "roomType": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-188.jpg"
+    },
+    {
+      "scene": 189,
+      "room": {
+        "roomType": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-189.jpg"
+    },
+    {
+      "scene": 190,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-190.jpg"
+    },
+    {
+      "scene": 191,
+      "room": {
+        "room_type": "other",
+        "amenities": []
+      },
+      "start": null,
+      "end": null,
+      "frame": "scene-191.jpg"
+    }
+  ],
+  "groupedFrames": [
+    {
+      "frames": [
+        {
+          "scene": 27,
+          "room": {
+            "room_type": "living room",
+            "amenities": [
+              "sofa",
+              "table",
+              "curtains",
+              "fan"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-027.jpg"
+        },
+        {
+          "scene": 28,
+          "room": {
+            "room_type": "living room",
+            "amenities": [
+              "sofa",
+              "table",
+              "curtains",
+              "AC",
+              "ceiling fan"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-028.jpg"
+        },
+        {
+          "scene": 29,
+          "room": {
+            "room_type": "living room",
+            "amenities": [
+              "sofa",
+              "table",
+              "AC"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-029.jpg"
+        },
+        {
+          "scene": 30,
+          "room": {
+            "room_type": "living room",
+            "amenities": [
+              "sofa"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-030.jpg"
+        },
+        {
+          "scene": 31,
+          "room": {
+            "room_type": "living room",
+            "amenities": [
+              "sofa",
+              "AC",
+              "table"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-031.jpg"
+        },
+        {
+          "scene": 32,
+          "room": {
+            "room_type": "living room",
+            "amenities": [
+              "AC",
+              "sofa",
+              "table"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-032.jpg"
+        },
+        {
+          "scene": 33,
+          "room": {
+            "room_type": "living room",
+            "amenities": [
+              "sofa",
+              "curtains",
+              "table"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-033.jpg"
+        },
+        {
+          "scene": 34,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-034.jpg"
+        }
+      ],
+      "room_id": "living room1"
+    },
+    {
+      "frames": [
+        {
+          "scene": 48,
+          "room": {
+            "roomType": "other",
+            "amenities": [
+              "AC",
+              "curtains"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-048.jpg"
+        },
+        {
+          "scene": 49,
+          "room": {
+            "room_type": "other",
+            "amenities": [
+              "curtains"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-049.jpg"
+        },
+        {
+          "scene": 50,
+          "room": {
+            "room_type": "other",
+            "amenities": [
+              "curtains"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-050.jpg"
+        },
+        {
+          "scene": 51,
+          "room": {
+            "roomType": "other",
+            "amenities": [
+              "curtains"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-051.jpg"
+        },
+        {
+          "scene": 52,
+          "room": {
+            "roomType": "bedroom",
+            "amenities": [
+              "bed"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-052.jpg"
+        }
+      ],
+      "room_id": "other13"
+    },
+    {
+      "frames": [
+        {
+          "scene": 60,
+          "room": {
+            "room_type": "bedroom",
+            "amenities": [
+              "bed",
+              "curtains"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-060.jpg"
+        },
+        {
+          "scene": 61,
+          "room": {
+            "room_type": "bedroom",
+            "amenities": [
+              "bed"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-061.jpg"
+        },
+        {
+          "scene": 62,
+          "room": {
+            "room_type": "bedroom",
+            "amenities": [
+              "wardrobe",
+              "mirror"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-062.jpg"
+        },
+        {
+          "scene": 63,
+          "room": {
+            "roomType": "bedroom",
+            "amenities": [
+              "wardrobe",
+              "mirror"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-063.jpg"
+        },
+        {
+          "scene": 64,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-064.jpg"
+        }
+      ],
+      "room_id": "bedroom6"
+    },
+    {
+      "frames": [
+        {
+          "scene": 66,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": [
+              "shower"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-066.jpg"
+        },
+        {
+          "scene": 67,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": [
+              "geyser"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-067.jpg"
+        },
+        {
+          "scene": 68,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": [
+              "toilet"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-068.jpg"
+        },
+        {
+          "scene": 69,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": [
+              "cabinet"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-069.jpg"
+        },
+        {
+          "scene": 70,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": [
+              "geyser",
+              "mirror",
+              "AC"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-070.jpg"
+        },
+        {
+          "scene": 71,
+          "room": {
+            "room_type": "hallway",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-071.jpg"
+        }
+      ],
+      "room_id": "bathroom2"
+    },
+    {
+      "frames": [
+        {
+          "scene": 81,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "refrigerator"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-081.jpg"
+        },
+        {
+          "scene": 82,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "refrigerator",
+              "washing machine"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-082.jpg"
+        },
+        {
+          "scene": 83,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "modular kitchen fittings",
+              "washing machine"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-083.jpg"
+        },
+        {
+          "scene": 84,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "refrigerator",
+              "washing machine"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-084.jpg"
+        },
+        {
+          "scene": 85,
+          "room": {
+            "roomType": "kitchen",
+            "amenities": [
+              "sink",
+              "storage cabinets"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-085.jpg"
+        },
+        {
+          "scene": 86,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "hob",
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-086.jpg"
+        },
+        {
+          "scene": 87,
+          "room": {
+            "roomType": "kitchen",
+            "amenities": [
+              "hob",
+              "chimney",
+              "TV",
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-087.jpg"
+        },
+        {
+          "scene": 88,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "chimney",
+              "hob",
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-088.jpg"
+        },
+        {
+          "scene": 89,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "hob",
+              "TV",
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-089.jpg"
+        },
+        {
+          "scene": 90,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-090.jpg"
+        },
+        {
+          "scene": 91,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "refrigerator",
+              "washing machine",
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-091.jpg"
+        },
+        {
+          "scene": 92,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-092.jpg"
+        },
+        {
+          "scene": 93,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-093.jpg"
+        },
+        {
+          "scene": 94,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "modular kitchen fittings",
+              "sink"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-094.jpg"
+        },
+        {
+          "scene": 95,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "refrigerator",
+              "geyser"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-095.jpg"
+        },
+        {
+          "scene": 96,
+          "room": {
+            "roomType": "other",
+            "amenities": [
+              "sink"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-096.jpg"
+        }
+      ],
+      "room_id": "kitchen_main"
+    },
+    {
+      "frames": [
+        {
+          "scene": 103,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": [
+              "geyser",
+              "mirror"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-103.jpg"
+        },
+        {
+          "scene": 104,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": [
+              "geyser",
+              "mirror",
+              "sink"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-104.jpg"
+        },
+        {
+          "scene": 105,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-105.jpg"
+        },
+        {
+          "scene": 106,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-106.jpg"
+        },
+        {
+          "scene": 107,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-107.jpg"
+        },
+        {
+          "scene": 108,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": [
+              "geyser",
+              "wash basin"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-108.jpg"
+        },
+        {
+          "scene": 109,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": [
+              "mirror"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-109.jpg"
+        },
+        {
+          "scene": 110,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": [
+              "toilet"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-110.jpg"
+        },
+        {
+          "scene": 111,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": [
+              "toilet"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-111.jpg"
+        },
+        {
+          "scene": 112,
+          "room": {
+            "roomType": "kitchen",
+            "amenities": [
+              "refrigerator"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-112.jpg"
+        }
+      ],
+      "room_id": "bathroom4"
+    },
+    {
+      "frames": [
+        {
+          "scene": 119,
+          "room": {
+            "roomType": "bedroom",
+            "amenities": [
+              "bed",
+              "AC",
+              "curtains"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-119.jpg"
+        },
+        {
+          "scene": 120,
+          "room": {
+            "room_type": "bedroom",
+            "amenities": [
+              "AC",
+              "bed",
+              "curtains"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-120.jpg"
+        },
+        {
+          "scene": 121,
+          "room": {
+            "room_type": "bedroom",
+            "amenities": [
+              "curtains",
+              "bed"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-121.jpg"
+        },
+        {
+          "scene": 122,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-122.jpg"
+        }
+      ],
+      "room_id": "bedroom8"
+    },
+    {
+      "frames": [
+        {
+          "scene": 130,
+          "room": {
+            "room_type": "bedroom",
+            "amenities": [
+              "bed",
+              "curtains"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-130.jpg"
+        },
+        {
+          "scene": 131,
+          "room": {
+            "room_type": "bedroom",
+            "amenities": [
+              "bed",
+              "curtains"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-131.jpg"
+        },
+        {
+          "scene": 132,
+          "room": {
+            "room_type": "bedroom",
+            "amenities": [
+              "AC",
+              "bed",
+              "curtains",
+              "mirror"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-132.jpg"
+        },
+        {
+          "scene": 133,
+          "room": {
+            "room_type": "bedroom",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-133.jpg"
+        },
+        {
+          "scene": 134,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-134.jpg"
+        }
+      ],
+      "room_id": "bedroom9"
+    },
+    {
+      "frames": [
+        {
+          "scene": 149,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "refrigerator",
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-149.jpg"
+        },
+        {
+          "scene": 150,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "washing machine",
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-150.jpg"
+        },
+        {
+          "scene": 151,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "hob",
+              "refrigerator",
+              "modular kitchen fittings",
+              "washing machine"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-151.jpg"
+        },
+        {
+          "scene": 152,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "refrigerator",
+              "hob"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-152.jpg"
+        },
+        {
+          "scene": 153,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "hob",
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-153.jpg"
+        },
+        {
+          "scene": 154,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "hob",
+              "chimney"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-154.jpg"
+        },
+        {
+          "scene": 155,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-155.jpg"
+        }
+      ],
+      "room_id": "kitchen_main"
+    },
+    {
+      "frames": [
+        {
+          "scene": 156,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-156.jpg"
+        },
+        {
+          "scene": 157,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-157.jpg"
+        },
+        {
+          "scene": 158,
+          "room": {
+            "roomType": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-158.jpg"
+        },
+        {
+          "scene": 159,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-159.jpg"
+        },
+        {
+          "scene": 160,
+          "room": {
+            "roomType": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-160.jpg"
+        },
+        {
+          "scene": 161,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-161.jpg"
+        },
+        {
+          "scene": 162,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-162.jpg"
+        },
+        {
+          "scene": 163,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-163.jpg"
+        },
+        {
+          "scene": 164,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-164.jpg"
+        },
+        {
+          "scene": 165,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-165.jpg"
+        },
+        {
+          "scene": 166,
+          "room": {
+            "room_type": "hallway",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-166.jpg"
+        }
+      ],
+      "room_id": "other28"
+    },
+    {
+      "frames": [
+        {
+          "scene": 168,
+          "room": {
+            "roomType": "kitchen",
+            "amenities": [
+              "modular kitchen fittings",
+              "sink"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-168.jpg"
+        },
+        {
+          "scene": 169,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "hob",
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-169.jpg"
+        },
+        {
+          "scene": 170,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "hob"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-170.jpg"
+        },
+        {
+          "scene": 171,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "modular kitchen fittings",
+              "sink"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-171.jpg"
+        },
+        {
+          "scene": 172,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "modular kitchen fittings",
+              "sink"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-172.jpg"
+        },
+        {
+          "scene": 173,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "sink",
+              "kitchen cabinets"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-173.jpg"
+        },
+        {
+          "scene": 174,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "sink",
+              "cabinets",
+              "countertop"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-174.jpg"
+        },
+        {
+          "scene": 175,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "sink",
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-175.jpg"
+        },
+        {
+          "scene": 176,
+          "room": {
+            "room_type": "living room",
+            "amenities": [
+              "sofa",
+              "table"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-176.jpg"
+        }
+      ],
+      "room_id": "kitchen_main"
+    },
+    {
+      "frames": [
+        {
+          "scene": 188,
+          "room": {
+            "roomType": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-188.jpg"
+        },
+        {
+          "scene": 189,
+          "room": {
+            "roomType": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-189.jpg"
+        },
+        {
+          "scene": 190,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-190.jpg"
+        },
+        {
+          "scene": 191,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-191.jpg"
+        },
+        null
+      ],
+      "room_id": "other32"
+    }
+  ],
+  "processedFrames": [
+    {
+      "frames": [
+        {
+          "scene": 27,
+          "room": {
+            "room_type": "living room",
+            "amenities": [
+              "sofa",
+              "table",
+              "curtains",
+              "fan"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-027.jpg"
+        },
+        {
+          "scene": 28,
+          "room": {
+            "room_type": "living room",
+            "amenities": [
+              "sofa",
+              "table",
+              "curtains",
+              "AC",
+              "ceiling fan"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-028.jpg"
+        },
+        {
+          "scene": 29,
+          "room": {
+            "room_type": "living room",
+            "amenities": [
+              "sofa",
+              "table",
+              "AC"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-029.jpg"
+        },
+        {
+          "scene": 30,
+          "room": {
+            "room_type": "living room",
+            "amenities": [
+              "sofa"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-030.jpg"
+        },
+        {
+          "scene": 31,
+          "room": {
+            "room_type": "living room",
+            "amenities": [
+              "sofa",
+              "AC",
+              "table"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-031.jpg"
+        },
+        {
+          "scene": 32,
+          "room": {
+            "room_type": "living room",
+            "amenities": [
+              "AC",
+              "sofa",
+              "table"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-032.jpg"
+        },
+        {
+          "scene": 33,
+          "room": {
+            "room_type": "living room",
+            "amenities": [
+              "sofa",
+              "curtains",
+              "table"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-033.jpg"
+        },
+        {
+          "scene": 34,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-034.jpg"
+        }
+      ],
+      "room_id": "living room1"
+    },
+    {
+      "frames": [
+        {
+          "scene": 48,
+          "room": {
+            "roomType": "other",
+            "amenities": [
+              "AC",
+              "curtains"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-048.jpg"
+        },
+        {
+          "scene": 49,
+          "room": {
+            "room_type": "other",
+            "amenities": [
+              "curtains"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-049.jpg"
+        },
+        {
+          "scene": 50,
+          "room": {
+            "room_type": "other",
+            "amenities": [
+              "curtains"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-050.jpg"
+        },
+        {
+          "scene": 51,
+          "room": {
+            "roomType": "other",
+            "amenities": [
+              "curtains"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-051.jpg"
+        },
+        {
+          "scene": 52,
+          "room": {
+            "roomType": "bedroom",
+            "amenities": [
+              "bed"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-052.jpg"
+        }
+      ],
+      "room_id": "other13"
+    },
+    {
+      "frames": [
+        {
+          "scene": 60,
+          "room": {
+            "room_type": "bedroom",
+            "amenities": [
+              "bed",
+              "curtains"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-060.jpg"
+        },
+        {
+          "scene": 61,
+          "room": {
+            "room_type": "bedroom",
+            "amenities": [
+              "bed"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-061.jpg"
+        },
+        {
+          "scene": 62,
+          "room": {
+            "room_type": "bedroom",
+            "amenities": [
+              "wardrobe",
+              "mirror"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-062.jpg"
+        },
+        {
+          "scene": 63,
+          "room": {
+            "roomType": "bedroom",
+            "amenities": [
+              "wardrobe",
+              "mirror"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-063.jpg"
+        },
+        {
+          "scene": 64,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-064.jpg"
+        }
+      ],
+      "room_id": "bedroom6"
+    },
+    {
+      "frames": [
+        {
+          "scene": 66,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": [
+              "shower"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-066.jpg"
+        },
+        {
+          "scene": 67,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": [
+              "geyser"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-067.jpg"
+        },
+        {
+          "scene": 68,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": [
+              "toilet"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-068.jpg"
+        },
+        {
+          "scene": 69,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": [
+              "cabinet"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-069.jpg"
+        },
+        {
+          "scene": 70,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": [
+              "geyser",
+              "mirror",
+              "AC"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-070.jpg"
+        },
+        {
+          "scene": 71,
+          "room": {
+            "room_type": "hallway",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-071.jpg"
+        }
+      ],
+      "room_id": "bathroom2"
+    },
+    {
+      "frames": [
+        {
+          "scene": 81,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "refrigerator"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-081.jpg"
+        },
+        {
+          "scene": 82,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "refrigerator",
+              "washing machine"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-082.jpg"
+        },
+        {
+          "scene": 83,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "modular kitchen fittings",
+              "washing machine"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-083.jpg"
+        },
+        {
+          "scene": 84,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "refrigerator",
+              "washing machine"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-084.jpg"
+        },
+        {
+          "scene": 85,
+          "room": {
+            "roomType": "kitchen",
+            "amenities": [
+              "sink",
+              "storage cabinets"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-085.jpg"
+        },
+        {
+          "scene": 86,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "hob",
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-086.jpg"
+        },
+        {
+          "scene": 87,
+          "room": {
+            "roomType": "kitchen",
+            "amenities": [
+              "hob",
+              "chimney",
+              "TV",
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-087.jpg"
+        },
+        {
+          "scene": 88,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "chimney",
+              "hob",
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-088.jpg"
+        },
+        {
+          "scene": 89,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "hob",
+              "TV",
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-089.jpg"
+        },
+        {
+          "scene": 90,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-090.jpg"
+        },
+        {
+          "scene": 91,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "refrigerator",
+              "washing machine",
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-091.jpg"
+        },
+        {
+          "scene": 92,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-092.jpg"
+        },
+        {
+          "scene": 93,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-093.jpg"
+        },
+        {
+          "scene": 94,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "modular kitchen fittings",
+              "sink"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-094.jpg"
+        },
+        {
+          "scene": 95,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "refrigerator",
+              "geyser"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-095.jpg"
+        },
+        {
+          "scene": 96,
+          "room": {
+            "roomType": "other",
+            "amenities": [
+              "sink"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-096.jpg"
+        }
+      ],
+      "room_id": "kitchen_main"
+    },
+    {
+      "frames": [
+        {
+          "scene": 103,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": [
+              "geyser",
+              "mirror"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-103.jpg"
+        },
+        {
+          "scene": 104,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": [
+              "geyser",
+              "mirror",
+              "sink"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-104.jpg"
+        },
+        {
+          "scene": 105,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-105.jpg"
+        },
+        {
+          "scene": 106,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-106.jpg"
+        },
+        {
+          "scene": 107,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-107.jpg"
+        },
+        {
+          "scene": 108,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": [
+              "geyser",
+              "wash basin"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-108.jpg"
+        },
+        {
+          "scene": 109,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": [
+              "mirror"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-109.jpg"
+        },
+        {
+          "scene": 110,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": [
+              "toilet"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-110.jpg"
+        },
+        {
+          "scene": 111,
+          "room": {
+            "room_type": "bathroom",
+            "amenities": [
+              "toilet"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-111.jpg"
+        },
+        {
+          "scene": 112,
+          "room": {
+            "roomType": "kitchen",
+            "amenities": [
+              "refrigerator"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-112.jpg"
+        }
+      ],
+      "room_id": "bathroom4"
+    },
+    {
+      "frames": [
+        {
+          "scene": 119,
+          "room": {
+            "roomType": "bedroom",
+            "amenities": [
+              "bed",
+              "AC",
+              "curtains"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-119.jpg"
+        },
+        {
+          "scene": 120,
+          "room": {
+            "room_type": "bedroom",
+            "amenities": [
+              "AC",
+              "bed",
+              "curtains"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-120.jpg"
+        },
+        {
+          "scene": 121,
+          "room": {
+            "room_type": "bedroom",
+            "amenities": [
+              "curtains",
+              "bed"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-121.jpg"
+        },
+        {
+          "scene": 122,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-122.jpg"
+        }
+      ],
+      "room_id": "bedroom8"
+    },
+    {
+      "frames": [
+        {
+          "scene": 130,
+          "room": {
+            "room_type": "bedroom",
+            "amenities": [
+              "bed",
+              "curtains"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-130.jpg"
+        },
+        {
+          "scene": 131,
+          "room": {
+            "room_type": "bedroom",
+            "amenities": [
+              "bed",
+              "curtains"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-131.jpg"
+        },
+        {
+          "scene": 132,
+          "room": {
+            "room_type": "bedroom",
+            "amenities": [
+              "AC",
+              "bed",
+              "curtains",
+              "mirror"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-132.jpg"
+        },
+        {
+          "scene": 133,
+          "room": {
+            "room_type": "bedroom",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-133.jpg"
+        },
+        {
+          "scene": 134,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-134.jpg"
+        }
+      ],
+      "room_id": "bedroom9"
+    },
+    {
+      "frames": [
+        {
+          "scene": 149,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "refrigerator",
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-149.jpg"
+        },
+        {
+          "scene": 150,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "washing machine",
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-150.jpg"
+        },
+        {
+          "scene": 151,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "hob",
+              "refrigerator",
+              "modular kitchen fittings",
+              "washing machine"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-151.jpg"
+        },
+        {
+          "scene": 152,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "refrigerator",
+              "hob"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-152.jpg"
+        },
+        {
+          "scene": 153,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "hob",
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-153.jpg"
+        },
+        {
+          "scene": 154,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "hob",
+              "chimney"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-154.jpg"
+        },
+        {
+          "scene": 155,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-155.jpg"
+        }
+      ],
+      "room_id": "kitchen_main"
+    },
+    {
+      "frames": [
+        {
+          "scene": 156,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-156.jpg"
+        },
+        {
+          "scene": 157,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-157.jpg"
+        },
+        {
+          "scene": 158,
+          "room": {
+            "roomType": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-158.jpg"
+        },
+        {
+          "scene": 159,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-159.jpg"
+        },
+        {
+          "scene": 160,
+          "room": {
+            "roomType": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-160.jpg"
+        },
+        {
+          "scene": 161,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-161.jpg"
+        },
+        {
+          "scene": 162,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-162.jpg"
+        },
+        {
+          "scene": 163,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-163.jpg"
+        },
+        {
+          "scene": 164,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-164.jpg"
+        },
+        {
+          "scene": 165,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-165.jpg"
+        },
+        {
+          "scene": 166,
+          "room": {
+            "room_type": "hallway",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-166.jpg"
+        }
+      ],
+      "room_id": "other28"
+    },
+    {
+      "frames": [
+        {
+          "scene": 168,
+          "room": {
+            "roomType": "kitchen",
+            "amenities": [
+              "modular kitchen fittings",
+              "sink"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-168.jpg"
+        },
+        {
+          "scene": 169,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "hob",
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-169.jpg"
+        },
+        {
+          "scene": 170,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "hob"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-170.jpg"
+        },
+        {
+          "scene": 171,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "modular kitchen fittings",
+              "sink"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-171.jpg"
+        },
+        {
+          "scene": 172,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "modular kitchen fittings",
+              "sink"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-172.jpg"
+        },
+        {
+          "scene": 173,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "sink",
+              "kitchen cabinets"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-173.jpg"
+        },
+        {
+          "scene": 174,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "sink",
+              "cabinets",
+              "countertop"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-174.jpg"
+        },
+        {
+          "scene": 175,
+          "room": {
+            "room_type": "kitchen",
+            "amenities": [
+              "sink",
+              "modular kitchen fittings"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-175.jpg"
+        },
+        {
+          "scene": 176,
+          "room": {
+            "room_type": "living room",
+            "amenities": [
+              "sofa",
+              "table"
+            ]
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-176.jpg"
+        }
+      ],
+      "room_id": "kitchen_main"
+    },
+    {
+      "frames": [
+        {
+          "scene": 188,
+          "room": {
+            "roomType": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-188.jpg"
+        },
+        {
+          "scene": 189,
+          "room": {
+            "roomType": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-189.jpg"
+        },
+        {
+          "scene": 190,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-190.jpg"
+        },
+        {
+          "scene": 191,
+          "room": {
+            "room_type": "other",
+            "amenities": []
+          },
+          "start": null,
+          "end": null,
+          "frame": "scene-191.jpg"
+        },
+        null
+      ],
+      "room_id": "other32"
+    }
+  ]
+}
